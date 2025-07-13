@@ -1,6 +1,6 @@
 编写者：[CLimber-Rong](https://github.com/CLimber-Rong/)
 
-该文章遵循[CC-BY-NC-SA 4.0协议（署名—非商业性使用—相同方式共享 4.0 协议](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
+该文章遵循[CC-BY-NC-SA 4.0协议（署名—非商业性使用—相同方式共享 4.0 协议）](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
 
 ## 第一版前言
 
